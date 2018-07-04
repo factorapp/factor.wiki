@@ -7,4 +7,4 @@ Factor
         - … not a single problem with us trashing that!
     - Client is not wired into anywhere else. It’s just avail for use
 - Components
-    - Use plush for templates
+    - Use plush for templates (this is on hold)
